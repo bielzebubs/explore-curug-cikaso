@@ -1,0 +1,32 @@
+# Misc
+*.log
+*.pyc
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# iOS
+ios/Pods/
+
+# Firebase / Secret
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Env
+.env

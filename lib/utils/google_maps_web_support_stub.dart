@@ -1,0 +1,1 @@
+bool isGoogleMapsApiAvailableImpl() => false;
